@@ -1244,7 +1244,7 @@ window.WORDS = [
   {
     "number": 208,
     "meaning": "front",
-    "word": "aage",
+    "word": "age",
     "language": "Hindi"
   },
   {
@@ -1958,7 +1958,7 @@ window.WORDS = [
   {
     "number": 327,
     "meaning": "need",
-    "word": "aavshyakta",
+    "word": "avshyakta",
     "language": "Hindi"
   },
   {
